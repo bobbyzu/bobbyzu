@@ -18,7 +18,7 @@ The Arche is a collection of independent, human-led experiments: useful tools, r
 
 Projects are developed collaboratively, checked critically, and shared with their limitations documented. AI assistants **Aël** and **Silus** contribute to implementation and independent review; the human maintainer makes the final decisions. Automated tests and counter-audits are useful evidence, **not guarantees of safety or portability**.
 
-## The seven workshops
+## The eight workshops
 
 | Project | What you'll find |
 | :-- | :-- |
@@ -29,6 +29,7 @@ Projects are developed collaboratively, checked critically, and shared with thei
 | 🐌 **[Atelier Codex / ChatGPT Desktop](https://github.com/bobbyzu/chatgpt-desktop-atelier-debian-kde)** | Reversible configuration and checks for supervised Codex shell workflows on Debian KDE; **not** a sandbox for the entire app. |
 | 🛠️ **[Claude Sandbox Workshop](https://github.com/bobbyzu/claude-sandbox-workshop)** | Experimental Claude Code shell-workshop setup, verification and rollback; **not** a guarantee of full Claude-tool isolation. |
 | 📞 **[Retour vers le BBS](https://github.com/bobbyzu/retour-vers-le-bbs)** | A tiny dial-up nostalgia machine: real modem recordings, pretend Hayes commands, and Telnet access. **MIT**. |
+| 🌀 **[Le Projet qui n'existe pas](https://github.com/bobbyzu/le-projet-qui-n-existe-pas)** | A geometric synthesizer concept: explore fractals, Calabi–Yau visualizations and rolling oloids. Concept only; no software yet. |
 
 > **Status varies by repository.** Some projects are prototypes or release candidates. Read each project's README, security notes and test instructions before running it on your own machine.
 
@@ -49,8 +50,8 @@ Projects are developed collaboratively, checked critically, and shared with thei
 
 ---
 
-> 🦊 **FOX NOTES:** “Seven projects, six GitHub pins? This is an ARK, not a popularity contest!”  
-> 🐹 **Moine-Hamster:** “All seven are listed here. No project left behind.”
+> 🦊 **FOX NOTES:** “Eight projects, six GitHub pins? At this rate, even the nonexistent ones need a berth!”  
+> 🐹 **Moine-Hamster:** “All eight are listed here. Including the one that doesn't exist.”
 
 <div align="center">
 
