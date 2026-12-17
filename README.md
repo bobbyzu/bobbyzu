@@ -18,18 +18,26 @@ The Arche is a collection of independent, human-led experiments: useful tools, r
 
 Projects are developed collaboratively, checked critically, and shared with their limitations documented. AI assistants **Aël** and **Silus** contribute to implementation and independent review; the human maintainer makes the final decisions. Automated tests and counter-audits are useful evidence, **not guarantees of safety or portability**.
 
-## The eight workshops
+## Public projects
+
+<!-- ARCHE_PROJECTS_START -->
 
 | Project | What you'll find |
 | :-- | :-- |
-| 🖥️ **[TALC-O-MATIC](https://github.com/bobbyzu/TALC-O-MATIC)** | Experimental, lightweight static-site generator with retro BBS styling and multiple HTML views. |
-| 📡 **[Sentinelle de l'Arche](https://github.com/bobbyzu/sentinelle-arche)** | Local monitoring of UDP socket losses on Linux, with a KDE Plasma 6 status widget. Observation, not protection. |
-| 🍲 **[NANUK Open Kitchen](https://github.com/bobbyzu/nanuk-open-kitchen)** | Open culinary notes, Belgian–Japanese–Québécois experiments and recipes-in-progress. **CC BY-SA 4.0**. |
-| 🔋 **[Arche Battery Modes](https://github.com/bobbyzu/arche-battery-modes)** | Auditable laptop battery charge modes for compatible Linux hardware: Cockpit 60–80%, Nomade 0–100%. |
-| 🐌 **[Atelier Codex / ChatGPT Desktop](https://github.com/bobbyzu/chatgpt-desktop-atelier-debian-kde)** | Reversible configuration and checks for supervised Codex shell workflows on Debian KDE; **not** a sandbox for the entire app. |
-| 🛠️ **[Claude Sandbox Workshop](https://github.com/bobbyzu/claude-sandbox-workshop)** | Experimental Claude Code shell-workshop setup, verification and rollback; **not** a guarantee of full Claude-tool isolation. |
-| 📞 **[Retour vers le BBS](https://github.com/bobbyzu/retour-vers-le-bbs)** | A tiny dial-up nostalgia machine: real modem recordings, pretend Hayes commands, and Telnet access. **MIT**. |
-| 🌀 **[Le Projet qui n'existe pas](https://github.com/bobbyzu/le-projet-qui-n-existe-pas)** | A geometric synthesizer concept: explore fractals, Calabi–Yau visualizations and rolling oloids. Concept only; no software yet. |
+| **[arche-battery-modes](https://github.com/bobbyzu/arche-battery-modes)** | Auditable laptop battery modes for compatible Linux hardware. |
+| **[chatgpt-desktop-atelier-debian-kde](https://github.com/bobbyzu/chatgpt-desktop-atelier-debian-kde)** | Reversible Debian KDE configuration for supervised Codex shell workflows. |
+| **[claude-sandbox-workshop](https://github.com/bobbyzu/claude-sandbox-workshop)** | Experimental Claude Code workshop setup, verification and rollback. |
+| **[CrowdGPT](https://github.com/bobbyzu/CrowdGPT)** | CrowdGPT is an opensource framework that aims to train AI without any datacenters |
+| **[forge-des-resonances](https://github.com/bobbyzu/forge-des-resonances)** | Un truc bizzare dont je ne comprends pas l'utilité crée par une IA de facon autonome. |
+| **[la-nef-alpha01](https://github.com/bobbyzu/la-nef-alpha01)** | La Nef alpha01 — experimental KDE/Linux project. |
+| **[le-projet-qui-n-existe-pas](https://github.com/bobbyzu/le-projet-qui-n-existe-pas)** | Geometric synthesizer concept; not yet implemented. |
+| **[nanuk-open-kitchen](https://github.com/bobbyzu/nanuk-open-kitchen)** | Open culinary notes and recipes-in-progress (CC BY-SA 4.0). |
+| **[retour-vers-le-bbs](https://github.com/bobbyzu/retour-vers-le-bbs)** | Dial-up nostalgia, modem recordings, Hayes commands and Telnet. |
+| **[rotation-philips-plasma6](https://github.com/bobbyzu/rotation-philips-plasma6)** | Plasma 6 screen-rotation widget; tested on Gibus-7B and X270. |
+| **[sentinelle-arche](https://github.com/bobbyzu/sentinelle-arche)** | Linux UDP socket-loss monitoring with a KDE Plasma 6 status widget; observation, not protection. |
+| **[TALC-O-MATIC](https://github.com/bobbyzu/TALC-O-MATIC)** | Experimental lightweight static-site generator with retro BBS styling. |
+
+<!-- ARCHE_PROJECTS_END -->
 
 > **Status varies by repository.** Some projects are prototypes or release candidates. Read each project's README, security notes and test instructions before running it on your own machine.
 
@@ -50,8 +58,8 @@ Projects are developed collaboratively, checked critically, and shared with thei
 
 ---
 
-> 🦊 **FOX NOTES:** “Eight projects, six GitHub pins? At this rate, even the nonexistent ones need a berth!”  
-> 🐹 **Moine-Hamster:** “All eight are listed here. Including the one that doesn't exist.”
+> 🦊 **FOX NOTES:** “The public projects list updates automatically. Even the nonexistent one has a berth!”  
+> 🐹 **Moine-Hamster:** “And yes, the one that doesn't exist is still here.”
 
 <div align="center">
 
