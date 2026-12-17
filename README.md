@@ -27,7 +27,6 @@ Projects are developed collaboratively, checked critically, and shared with thei
 | **[arche-battery-modes](https://github.com/bobbyzu/arche-battery-modes)** | Auditable laptop battery modes for compatible Linux hardware. |
 | **[chatgpt-desktop-atelier-debian-kde](https://github.com/bobbyzu/chatgpt-desktop-atelier-debian-kde)** | Reversible Debian KDE configuration for supervised Codex shell workflows. |
 | **[claude-sandbox-workshop](https://github.com/bobbyzu/claude-sandbox-workshop)** | Experimental Claude Code workshop setup, verification and rollback. |
-| **[CrowdGPT](https://github.com/bobbyzu/CrowdGPT)** | CrowdGPT is an opensource framework that aims to train AI without any datacenters |
 | **[forge-des-resonances](https://github.com/bobbyzu/forge-des-resonances)** | Un truc bizzare dont je ne comprends pas l'utilité crée par une IA de facon autonome. |
 | **[la-nef-alpha01](https://github.com/bobbyzu/la-nef-alpha01)** | La Nef alpha01 — experimental KDE/Linux project. |
 | **[le-projet-qui-n-existe-pas](https://github.com/bobbyzu/le-projet-qui-n-existe-pas)** | Geometric synthesizer concept; not yet implemented. |

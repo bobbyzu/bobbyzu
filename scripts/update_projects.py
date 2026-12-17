@@ -42,7 +42,7 @@ def get_public_repositories():
             break
     else:
         raise RuntimeError('Too many pages, not publishing incomplete inventory')
-    return sorted((r for r in items if not r.get('private') and not r.get('archived') and r.get('name') != OWNER),key=lambda r:r['name'].casefold())
+    return sorted((r for r in items if not r.get('private') and not r.get('archived') and r.get('name') != OWNER and not r.get('fork')),key=lambda r:r['name'].casefold())
 
 def main():
     original=README.read_text(encoding='utf-8')
